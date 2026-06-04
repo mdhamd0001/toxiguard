@@ -10,6 +10,16 @@
 
 ---
 
+## 🖥️ App Demo
+
+| Toxic Comment | Clean Comment |
+|:---:|:---:|
+| ![Toxic Result 1](assets/gui_toxic1.png) | ![Clean Result](assets/gui_clean.png) |
+
+![Toxic Result 2](assets/gui_toxic2.png)
+
+---
+
 ## 🏆 Key Results
 
 | Metric | BiLSTM (Baseline) | BERT (Fine-tuned) |
